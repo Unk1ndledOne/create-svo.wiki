@@ -5,6 +5,4 @@ https://docs.feed-the-beast.com/mod-docs/mods/suite/Quests/Developer - Questline
 
 https://kubejs.com - scripts, для модов имеющих совместимость смотреть на собственной странице
 
-\+ накидайте ещё моду
-
-найти 
+\+ накидайте ещё гайдов 
